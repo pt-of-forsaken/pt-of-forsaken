@@ -97,6 +97,10 @@ There is only one person updating this account, so please be patient because I c
   </p> 
   <a href="https://github.com/crazybloxer"> @crazybloxer </a>:pts crazyblox 1x1x1x1
 </p>
+  </p>
+<a href="https://github.com/coinflips"> @coinflips </a>:  ponytowns Chance (*´ω`*)
+</p>
+  </p>
 </p>
 <a href="https://github.com/carcrashxoxo"> @carcrashxoxo </a>:  ponytowns Azure (❁´◡`❁) 
 </p>
@@ -120,10 +124,6 @@ There is only one person updating this account, so please be patient because I c
 </p>
 <a href="https://github.com/FLORAISONS"> @FLORAISONS </a>: ponytowns Dusekkar (◍•ᴗ•◍)
 </p>
-</p>
-<a href="https://github.com/Gamblersi"> @Gamblersi </a>:  ponytowns Chance (*´ω`*)
-</p>
-  </p>
 <a href="https://github.com/glistenn"> @glistenn </a>: ponytowns Builderman :D
 </p>
  <a href="https://github.com/hwobae"> @hwobae </a>: ponytowns Green Envy 1x1x1x1
