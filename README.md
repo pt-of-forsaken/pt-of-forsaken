@@ -34,7 +34,7 @@ There is only one person updating this account, so please be patient because I c
 (`ω´)
 </p>
 </p>
-<a href="https://github.com/Gamblersi"> @Gamblersi </a>: #1 Doublefedora shipper (↑ω↑) 
+<a href="https://github.com/coinflips"> @coinflips </a>: #1 Doublefedora shipper (↑ω↑) 
 </p>
 </p>
 <a href="https://github.com/Jeverus"> @Jeverus </a>: #1 Slasher1337 shipper&fan(´ω`) 
