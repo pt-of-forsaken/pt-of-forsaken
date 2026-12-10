@@ -1,7 +1,7 @@
 <div align=center>  <img src="https://files.catbox.moe/7rh1hi.gif" alt="forsaken" width="600">
 </p>
 
-<div align=center > [created: 09/13/26] [updated: 12/5/26]
+<div align=center > [created: 09/13/26] [updated: 12/9/26]
 
 <div align=center>
   Hello! welcome to my forsaken nomination account, this is inspired by the other nominations accounts and by <a href="https://github.com/forsakentown"> @forsakentown </a> !! i am only doing forsaken characters or/and ships and etc, strawpage has more info! 
@@ -75,6 +75,9 @@
   </p>
   </p>
 <a href="https://github.com/UnluckiestGamble "> @UnluckiestGamble  </a>: #1 ichance shipper
+</p>
+    </p>
+<a href="https://github.com/xnosferatu"> @xnosferatu </a>: #1 cutthroat shipper(slasherXnosferatu)\(^0^)/  
 </p>
 </p>
 ───────── ♡♡♡♡ ─────────
@@ -183,9 +186,13 @@
 </p>
 <a href="https://github.com/viimsey"> @viimsey </a>:   ponytowns John doe (=0_0=)
 </p>
+  </p>
+<A href="https://github.com/xnosferatu"> @xnosferatu </a>: ponytowns Nosferatu!(♡´▽`♡)
+</P>
 </p>
 <A href="https://github.com/0SEVN7"> @0SEVN7 </a>: ponytowns 007n7
 </P>
+  
 ───────── ♡♡♡♡ ─────────
 </p>
 <a href="https://github.com/planetlordd"> @planetlordd  </a>:  planet lord of ponytown. (this is a forsaken account, but i'll add you cause I feel bad and I was following random accounts without checking >_<)
