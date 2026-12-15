@@ -87,6 +87,9 @@
 <a href="https://github.com/aspenolia"> @aspenolia </a>: ponytowns pre-forsaken Aspen(=^_^=)
 </p>
   </p>
+<a href="https://github.com/antoneIIi"> @antoneIIi </a>: ponytowns Soccer Legend 1x4 <3
+</p>
+  </p>
 <a href="https://github.com/andreslopper"> @andreslopper </a>: ponytowns Veeronica (≧∇≦)/  
 </p>
 <a href="https://github.com/BetrayedNotes"> @BetrayedNotes </a>: ponytowns Betrayed 1x4
