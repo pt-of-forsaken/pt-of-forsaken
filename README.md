@@ -1,7 +1,7 @@
 <div align=center>  <img src="https://files.catbox.moe/7rh1hi.gif" alt="forsaken" width="600">
 </p>
 
-<div align=center > [created: 09/13/26] [updated: 12/10/26]
+<div align=center > [created: 09/13/26] [updated: 12/15/26]
 
 <div align=center>
   Hello! welcome to my forsaken nomination account, this is inspired by the other nominations accounts and by <a href="https://github.com/forsakentown"> @forsakentown </a> !! i am only doing forsaken characters or/and ships and etc, strawpage has more info! 
