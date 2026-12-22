@@ -1,7 +1,7 @@
 <div align=center>  <img src="https://files.catbox.moe/7rh1hi.gif" alt="forsaken" width="600">
 </p>
 
-<div align=center > [created: 09/13/26] [updated: 12/21/26]
+<div align=center > [created: 09/13/26] [updated: 12/22/26]
 
 <div align=center>
   Hello! welcome to my forsaken nomination account, this is inspired by the other nominations accounts and by <a href="https://github.com/forsakentown"> @forsakentown </a> !! i am only doing forsaken characters or/and ships and etc, strawpage has more info! 
@@ -109,6 +109,9 @@
 </p>
   </p>
 <a href="https://github.com/casinosdebt"> @casinosdebt </a>: ponytowns Lance ˙˚ʚ(´◡`)ɞ˚˙
+</p>
+    </p>
+<a href="https://github.com/chxncex"> @chxncex </a>:  ponytowns sinister staker chance (´ω`)
 </p>
 </p>
 <a href="https://github.com/carcrashxoxo"> @carcrashxoxo </a>:  ponytowns Azure (❁´◡`❁) 
